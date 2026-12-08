@@ -1,5 +1,395 @@
 (function () {
   var properties = {
+    "pecan-gap": {
+      name: "Farm to Market Road 1530",
+      cardTitle: "Pecan Gap TX 75469",
+      address: "Farm to Market Road 1530, Pecan Gap, TX 75469",
+      subtitle: "Land for sale · Pecan Gap, Texas",
+      type: "Land",
+      acreage: "Contact LAND-STAR for current acreage",
+      frontage: "Farm to Market Road 1530",
+      overview: "Farm to Market Road 1530 | Pecan Gap, Texas",
+      description: [
+        "This land listing is located on Farm to Market Road 1530 in Pecan Gap, Texas. See the original Crexi listing or contact LAND-STAR for current acreage, pricing and offering materials.",
+        "Confirm property boundaries, access, utilities, land-use requirements and other property details with current listing materials and qualified professionals."
+      ],
+      highlights: [
+        "Farm to Market Road 1530, Pecan Gap, TX 75469",
+        "Property photos and parcel image included in the gallery",
+        "Contact LAND-STAR or view Crexi for current listing information"
+      ],
+      facts: [
+        ["Property type", "Land"],
+        ["Location", "Pecan Gap, TX 75469"],
+        ["Acreage", "Contact LAND-STAR for current acreage"],
+        ["Road reference", "Farm to Market Road 1530"]
+      ],
+      dueDiligence: [
+        "Confirm acreage, boundaries, access and title using current survey and title materials.",
+        "Verify utilities, land-use requirements, drainage and other site conditions."
+      ],
+      photos: [
+        {
+          src: "Images/pecan-gap-1530-01.jpg",
+          alt: "Roadside view of Farm to Market Road 1530 near the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-02.jpg",
+          alt: "Roadside view across the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-03.jpg",
+          alt: "Field and tree along the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-04.jpg",
+          alt: "Open field and fence at the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-05.jpg",
+          alt: "Farm to Market Road 1530 and adjoining pasture"
+        },
+        {
+          src: "Images/pecan-gap-1530-06.jpg",
+          alt: "Open pasture near Farm to Market Road 1530"
+        },
+        {
+          src: "Images/pecan-gap-1530-07.jpg",
+          alt: "Pasture and a tree at the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-08.jpg",
+          alt: "Pasture and tree line at the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-09.jpg",
+          alt: "Open pasture with a distant tree line"
+        },
+        {
+          src: "Images/pecan-gap-1530-10.jpg",
+          alt: "Fenced pasture at the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-11.jpg",
+          alt: "Fenced pasture and gate at the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-12.jpg",
+          alt: "Pasture entrance and gate near Farm to Market Road 1530"
+        },
+        {
+          src: "Images/pecan-gap-1530-13.jpg",
+          alt: "View across the Pecan Gap pasture from a gate"
+        },
+        {
+          src: "Images/pecan-gap-1530-14.jpg",
+          alt: "Pasture and fence at the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-15.jpg",
+          alt: "Roadside view of the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-16.jpg",
+          alt: "Farm to Market Road 1530 beside open pasture"
+        },
+        {
+          src: "Images/pecan-gap-1530-17.jpg",
+          alt: "View along the road near the Pecan Gap property"
+        },
+        {
+          src: "Images/pecan-gap-1530-18.png",
+          alt: "Aerial parcel map for Farm to Market Road 1530 in Pecan Gap, Texas"
+        },
+        {
+          src: "Images/pecan-gap-1530-19.jpg",
+          alt: "Additional roadside view of the Pecan Gap property"
+        }
+      ],
+      photoNote: "Property photos and parcel image supplied by LAND-STAR.",
+      listingLinks: [],
+      source: "https://www.crexi.com/properties/2784503/texas-farm-to-market-road-1530",
+      map: {
+        url: "https://www.google.com/maps/search/?api=1&query=Farm+to+Market+Road+1530%2C+Pecan+Gap%2C+TX+75469",
+        query: "Farm to Market Road 1530, Pecan Gap, TX 75469"
+      }
+    },
+    "sunshine-road": {
+      name: "Sunshine Road",
+      cardTitle: "Holland TX 76534 | 427+ Acres",
+      address: "Sunshine Road, Holland, TX 76534",
+      subtitle: "427+ acres · Holland, Texas",
+      type: "Land",
+      acreage: "427+ acres",
+      frontage: "Sunshine Road",
+      overview: "Sunshine Road | Holland, Texas",
+      description: [
+        "This 427+ acre land listing is on Sunshine Road in Holland, Texas. Visit the Crexi listing or contact LAND-STAR for current property details and offering materials.",
+        "Confirm acreage, boundaries, access, utilities, land-use requirements and other property details using current listing materials and qualified professionals."
+      ],
+      highlights: [
+        "427+ acres on Sunshine Road",
+        "Holland, TX 76534",
+        "See Crexi or contact LAND-STAR for current listing information"
+      ],
+      facts: [
+        ["Property type", "Land"],
+        ["Acreage", "427+ acres"],
+        ["Location", "Holland, TX 76534"],
+        ["Road reference", "Sunshine Road"]
+      ],
+      dueDiligence: [
+        "Verify acreage, boundaries, legal access and title using current survey and title materials.",
+        "Confirm utility availability, land-use requirements, drainage and other site conditions."
+      ],
+      photos: [
+        {
+          src: "Images/sunshine-road-holland-01.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 1"
+        },
+        {
+          src: "Images/sunshine-road-holland-02.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 2"
+        },
+        {
+          src: "Images/sunshine-road-holland-03.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 3"
+        },
+        {
+          src: "Images/sunshine-road-holland-04.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 4"
+        },
+        {
+          src: "Images/sunshine-road-holland-05.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 5"
+        },
+        {
+          src: "Images/sunshine-road-holland-06.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 6"
+        },
+        {
+          src: "Images/sunshine-road-holland-07.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 7"
+        },
+        {
+          src: "Images/sunshine-road-holland-08.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 8"
+        },
+        {
+          src: "Images/sunshine-road-holland-09.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 9"
+        },
+        {
+          src: "Images/sunshine-road-holland-10.jpg",
+          alt: "Aerial view of the Sunshine Road property in Holland, Texas, photo 10"
+        }
+      ],
+      photoNote: "Property photos supplied by LAND-STAR.",
+      listingLinks: [],
+      source: "https://www.crexi.com/properties/2649913/holland-tx-76534",
+      map: {
+        url: "https://www.google.com/maps/search/?api=1&query=Sunshine+Road%2C+Holland%2C+TX+76534",
+        query: "Sunshine Road, Holland, TX 76534"
+      }
+    },
+    "venus-cr-108": {
+      name: "13762 County Road 108",
+      cardTitle: "Venus TX 76084",
+      address: "13762 CR 108, Venus, TX 76084",
+      subtitle: "Land listing · Venus, Texas",
+      type: "Land",
+      acreage: "Contact LAND-STAR for current acreage",
+      frontage: "County Road 108",
+      overview: "13762 County Road 108 | Venus, Texas",
+      description: [
+        "This land listing is at 13762 County Road 108 in Venus, Texas. Visit the Crexi listing or contact LAND-STAR for current acreage, pricing and offering materials.",
+        "Confirm property boundaries, access, utilities, land-use requirements and other property details using current listing materials and qualified professionals."
+      ],
+      highlights: [
+        "13762 County Road 108",
+        "Venus, TX 76084",
+        "Contact LAND-STAR or view Crexi for current listing information"
+      ],
+      facts: [
+        ["Property type", "Land"],
+        ["Location", "Venus, TX 76084"],
+        ["Road reference", "County Road 108"],
+        ["Acreage", "Contact LAND-STAR for current acreage"]
+      ],
+      dueDiligence: [
+        "Verify acreage, boundaries, legal access and title using current survey and title materials.",
+        "Confirm utility availability, land-use requirements, drainage and other site conditions."
+      ],
+      photos: [
+        {
+          src: "Images/venus-cr-108-01.jpg",
+          alt: "Property photo 1 of 13762 County Road 108 in Venus, Texas"
+        },
+        {
+          src: "Images/venus-cr-108-02.jpg",
+          alt: "Property photo 2 of 13762 County Road 108 in Venus, Texas"
+        },
+        {
+          src: "Images/venus-cr-108-03.jpg",
+          alt: "Property photo 3 of 13762 County Road 108 in Venus, Texas"
+        },
+        {
+          src: "Images/venus-cr-108-04.jpg",
+          alt: "Property photo 4 of 13762 County Road 108 in Venus, Texas"
+        },
+        {
+          src: "Images/venus-cr-108-05.jpg",
+          alt: "Property photo 5 of 13762 County Road 108 in Venus, Texas"
+        },
+        {
+          src: "Images/venus-cr-108-06.jpg",
+          alt: "Property photo 6 of 13762 County Road 108 in Venus, Texas"
+        },
+        {
+          src: "Images/venus-cr-108-07.jpg",
+          alt: "Property photo 7 of 13762 County Road 108 in Venus, Texas"
+        },
+        {
+          src: "Images/venus-cr-108-08.jpg",
+          alt: "Property photo 8 of 13762 County Road 108 in Venus, Texas"
+        }
+      ],
+      photoNote: "Property photos supplied by LAND-STAR.",
+      listingLinks: [],
+      source: "https://www.crexi.com/properties/2012555/texas-13762-cr-108-venus-texas-76084?recommId=3f141199ff8ba3a14b4ad097f8aec9e1",
+      map: {
+        url: "https://www.google.com/maps/search/?api=1&query=13762+County+Road+108%2C+Venus%2C+TX+76084",
+        query: "13762 County Road 108, Venus, TX 76084"
+      }
+    },
+    "sherman-hall-road": {
+      name: "999 Hall Road",
+      cardTitle: "Sherman TX 75090 | 11.7 Acres",
+      address: "999 Hall Road, Sherman, TX 75090",
+      subtitle: "11.7 acres · Sherman, Texas",
+      type: "Land",
+      acreage: "11.7 acres",
+      frontage: "Hall Road",
+      overview: "999 Hall Road | Sherman, Texas",
+      description: [
+        "This approximately 11.7 acre land listing is at 999 Hall Road in Sherman, Texas. Visit the Crexi listing or contact LAND-STAR for current property details and offering materials.",
+        "Confirm acreage, boundaries, access, utilities, land-use requirements and other property details using current listing materials and qualified professionals."
+      ],
+      highlights: [
+        "Approximately 11.7 acres",
+        "999 Hall Road, Sherman, TX 75090",
+        "See Crexi or contact LAND-STAR for current listing information"
+      ],
+      facts: [
+        ["Property type", "Land"],
+        ["Acreage", "11.7 acres"],
+        ["Location", "Sherman, TX 75090"],
+        ["Road reference", "Hall Road"]
+      ],
+      dueDiligence: [
+        "Verify acreage, boundaries, legal access and title using current survey and title materials.",
+        "Confirm utility availability, land-use requirements, drainage and other site conditions."
+      ],
+      photos: [
+        {
+          src: "Images/sherman-hall-road-01.jpeg",
+          alt: "View of the road and land at 999 Hall Road in Sherman, Texas"
+        },
+        {
+          src: "Images/sherman-hall-road-02.png",
+          alt: "Aerial parcel map for 999 Hall Road in Sherman, Texas"
+        },
+        {
+          src: "Images/sherman-hall-road-03.jpeg",
+          alt: "View of the road and property at 999 Hall Road in Sherman, Texas"
+        },
+        {
+          src: "Images/sherman-hall-road-04.jpeg",
+          alt: "Roadside view of land at 999 Hall Road in Sherman, Texas"
+        },
+        {
+          src: "Images/sherman-hall-road-05.jpeg",
+          alt: "Open land at 999 Hall Road in Sherman, Texas"
+        },
+        {
+          src: "Images/sherman-hall-road-06.jpeg",
+          alt: "Roadside view of the property at 999 Hall Road in Sherman, Texas"
+        },
+        {
+          src: "Images/sherman-hall-road-07.jpeg",
+          alt: "Open field at 999 Hall Road in Sherman, Texas"
+        },
+        {
+          src: "Images/sherman-hall-road-08.jpeg",
+          alt: "View across the land at 999 Hall Road in Sherman, Texas"
+        }
+      ],
+      photoNote: "Property photos and parcel image supplied by LAND-STAR.",
+      listingLinks: [],
+      source: "https://www.crexi.com/properties/2599654/texas-999-hall-rd-sherman-tx-75090?recommId=7a77bc6020309e1a35c648399130bd65",
+      map: {
+        url: "https://www.google.com/maps/search/?api=1&query=999+Hall+Road%2C+Sherman%2C+TX+75090",
+        query: "999 Hall Road, Sherman, TX 75090"
+      }
+    },
+    "gause-cr-354": {
+      name: "300 County Road 354",
+      cardTitle: "Gause TX 77857",
+      address: "Hwy 79, 300 CR 354, Gause, TX 77857",
+      subtitle: "Land listing · Gause, Texas",
+      type: "Land",
+      acreage: "Contact LAND-STAR for current acreage",
+      frontage: "Highway 79 and County Road 354",
+      overview: "Highway 79 and County Road 354 | Gause, Texas",
+      description: [
+        "This land listing is at Highway 79 and County Road 354 in Gause, Texas. Visit the Crexi listing or contact LAND-STAR for current acreage, pricing and offering materials.",
+        "Confirm property boundaries, access, utilities, land-use requirements and other property details using current listing materials and qualified professionals."
+      ],
+      highlights: [
+        "Highway 79 and County Road 354",
+        "Gause, TX 77857",
+        "Contact LAND-STAR or view Crexi for current listing information"
+      ],
+      facts: [
+        ["Property type", "Land"],
+        ["Location", "Gause, TX 77857"],
+        ["Road reference", "Highway 79 and County Road 354"],
+        ["Acreage", "Contact LAND-STAR for current acreage"]
+      ],
+      dueDiligence: [
+        "Verify acreage, boundaries, legal access and title using current survey and title materials.",
+        "Confirm utility availability, land-use requirements, drainage and other site conditions."
+      ],
+      photos: [
+        {
+          src: "Images/gause-178-acres-01.jpg",
+          alt: "Aerial view of the Gause land listing along Highway 79"
+        },
+        {
+          src: "Images/gause-178-acres-02.jpg",
+          alt: "Aerial view across the Gause property"
+        },
+        {
+          src: "Images/gause-178-acres-03.jpg",
+          alt: "Additional aerial view of the Gause land"
+        },
+        {
+          src: "Images/gause-178-acres-04.jpg",
+          alt: "Creek and wooded area on the Gause property"
+        },
+        {
+          src: "Images/gause-178-acres-05.jpg",
+          alt: "Aerial view of open land at the Gause property"
+        }
+      ],
+      photoNote: "Property photos supplied by LAND-STAR.",
+      listingLinks: [],
+      source: "https://www.crexi.com/properties/1983172/texas-hwy-79-300-cr-354-gause-texas-77857?recommId=64aa56a1b06cf61826737605dcfbb15a",
+      map: {
+        url: "https://www.google.com/maps/search/?api=1&query=Hwy+79%2C+300+CR+354%2C+Gause%2C+TX+77857",
+        query: "Hwy 79, 300 CR 354, Gause, TX 77857"
+      }
+    },
     niederwald: {
       name: "6890 Niederwald Strasse",
       cardTitle: "Niederwald Strasse TX 78640",
@@ -33,11 +423,41 @@
         "Confirm driveway approvals, land-use requirements and utility availability and capacity.",
         "Review drainage, floodplain, easements, environmental constraints and site-improvement needs."
       ],
-      photos: [{
-        src: "https://crexi.com/images/format=auto,width=900,height=600/assets/2670958/12cf70764bd349bf8178fd2d22a5b3ec.PNG",
-        alt: "Commercial land at 6890 Niederwald Strasse, Niederwald, Texas"
-      }],
-      photoNote: "Image from the Crexi property listing.",
+      photos: [
+        {
+          src: "Images/niederwald-6890-01.jpg",
+          alt: "Aerial view of 6890 Niederwald Strasse in Niederwald, Texas"
+        },
+        {
+          src: "Images/niederwald-6890-02.jpg",
+          alt: "Second aerial view of the 6890 Niederwald Strasse property"
+        },
+        {
+          src: "Images/niederwald-6890-03.jpg",
+          alt: "Ground-level view of the 6890 Niederwald Strasse property"
+        },
+        {
+          src: "Images/niederwald-6890-04.jpg",
+          alt: "View across the 6890 Niederwald Strasse property"
+        },
+        {
+          src: "Images/niederwald-6890-05.jpg",
+          alt: "Additional property view at 6890 Niederwald Strasse"
+        },
+        {
+          src: "Images/niederwald-6890-06.jpg",
+          alt: "Additional view of the 6890 Niederwald Strasse property"
+        },
+        {
+          src: "Images/niederwald-6890-07.jpg",
+          alt: "Additional aerial view of the 6890 Niederwald Strasse property"
+        },
+        {
+          src: "https://crexi.com/images/format=auto,width=900,height=600/assets/2670958/12cf70764bd349bf8178fd2d22a5b3ec.PNG",
+          alt: "Commercial land at 6890 Niederwald Strasse, Niederwald, Texas"
+        }
+      ],
+      photoNote: "Property photos supplied by LAND-STAR and an image from Crexi.",
       listingLinks: [],
       brochure: {
         href: "pdfs/6890-Niederwald-Strasse-Marketing-Flyer.pdf",
@@ -99,27 +519,27 @@
     },
     "cedar-creek": {
       name: "TBD 732 High Grove Road",
-      cardTitle: "High Grove Rd, Cedar Creek | 291.281Ac",
+      cardTitle: "High Grove Rd, Cedar Creek | 360 Ac",
       address: "TBD 732 High Grove Road, Cedar Creek, TX 78612",
       subtitle: "Residential development potential · Near Austin and Bastrop",
       type: "Land",
-      acreage: "Approximately 291.281 acres",
+      acreage: "Approximately 360 acres",
       frontage: "High Grove Road",
       overview: "Large Cedar Creek Tract | Residential Development Potential",
       description: [
-        "This approximately 291.281-acre tract in Cedar Creek is described in seller materials as a residential development opportunity within reach of Austin and Bastrop. The property is reported to include upland areas outside the floodplain and nearby utilities.",
+        "This approximately 360-acre tract in Cedar Creek is described in seller materials as a residential development opportunity within reach of Austin and Bastrop. The property is reported to include upland areas outside the floodplain and nearby utilities.",
         "Seller materials state that a wastewater discharge permit application has been filed and is pending. Permit status, potential capacity, conditions and required infrastructure must be confirmed with current agency records; no final approval or development yield is represented.",
         "Evaluate access, utilities, drainage, floodplain, title, environmental conditions, zoning and subdivision requirements with qualified professionals."
       ],
       highlights: [
-        "Approximately 291.281 acres in Cedar Creek",
+        "Approximately 360 acres in Cedar Creek",
         "Residential development concepts may be evaluated",
         "Wastewater permit application reported filed and pending; status to be verified",
         "Seller materials report nearby utilities and upland areas"
       ],
       facts: [
         ["Property type", "Land"],
-        ["Approximate acreage", "291.281 acres"],
+        ["Approximate acreage", "360 acres"],
         ["Location", "Cedar Creek, TX 78612"],
         ["Road reference", "High Grove Road"],
         ["Reported wastewater status", "Application reported filed; current status to be verified"]
@@ -129,11 +549,53 @@
         "Review current wastewater permit correspondence and verify status and any authorized capacity.",
         "Verify utility capacity, floodplain, drainage, soils, environmental conditions and subdivision requirements."
       ],
-      photos: [{
-        src: "Images/Cedar-Creek-picture.JPG",
-        alt: "Property image for the High Grove Road land listing in Cedar Creek, Texas"
-      }],
-      photoNote: "LAND-STAR property image.",
+      photos: [
+        {
+          src: "Images/Cedar-Creek-picture.JPG",
+          alt: "Original property image for the High Grove Road land listing in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-01.jpg",
+          alt: "Property photo 1 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-02.jpg",
+          alt: "Property photo 2 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-03.jpg",
+          alt: "Property photo 3 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-04.jpg",
+          alt: "Property photo 4 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-05.jpg",
+          alt: "Property photo 5 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-06.jpg",
+          alt: "Property photo 6 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-07.jpg",
+          alt: "Property photo 7 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-08.jpg",
+          alt: "Property photo 8 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-09.jpg",
+          alt: "Property photo 9 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        },
+        {
+          src: "Images/cedar-creek-high-grove-10.jpg",
+          alt: "Property photo 10 of TBD 732 High Grove Road in Cedar Creek, Texas"
+        }
+      ],
+      photoNote: "Property photos supplied by LAND-STAR.",
       listingLinks: [],
       brochure: {
         href: "pdfs/TBD-732-High-Grove-Road-Cedar-Creek.pdf",
@@ -396,11 +858,73 @@
         "Confirm water and sewer service capacity and connection requirements directly with providers.",
         "Review floodplain, drainage, environmental conditions and applicable subdivision approvals."
       ],
-      photos: [{
-        src: "Images/bartlett image.jpg",
-        alt: "Property image for the Harold Clark Road listing in Bartlett, Texas"
-      }],
-      photoNote: "LAND-STAR property image.",
+      photos: [
+        {
+          src: "Images/bartlett image.jpg",
+          alt: "Existing property image for the Harold Clark Road listing in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-01.jpg",
+          alt: "Property photo 1 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-02.jpg",
+          alt: "Property photo 2 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-03.jpg",
+          alt: "Property photo 3 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-04.jpg",
+          alt: "Property photo 4 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-05.jpg",
+          alt: "Property photo 5 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-06.jpg",
+          alt: "Property photo 6 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-07.jpg",
+          alt: "Property photo 7 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-08.jpg",
+          alt: "Property photo 8 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-09.jpg",
+          alt: "Property photo 9 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-10.jpg",
+          alt: "Property photo 10 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-11.jpg",
+          alt: "Property photo 11 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-12.jpg",
+          alt: "Property photo 12 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-13.jpg",
+          alt: "Property photo 13 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-14.jpg",
+          alt: "Property photo 14 of Harold Clark Road in Bartlett, Texas"
+        },
+        {
+          src: "Images/bartlett-harold-clark-15.jpg",
+          alt: "Property photo 15 of Harold Clark Road in Bartlett, Texas"
+        }
+      ],
+      photoNote: "Property photos supplied by LAND-STAR.",
       listingLinks: [],
       brochure: {
         href: "pdfs/bartlett brochure.pdf",
@@ -444,11 +968,29 @@
         "Verify water and electric service capacity, connection costs and timing.",
         "Review zoning and land-use requirements, drainage, environmental conditions and required approvals."
       ],
-      photos: [{
-        src: "Images/FM 2578 Terrell-171ac.jpg",
-        alt: "Aerial property image for 8461 FM 2578 in Terrell, Texas"
-      }],
-      photoNote: "LAND-STAR property image.",
+      photos: [
+        {
+          src: "Images/terrell-171-acres-01.jpg",
+          alt: "Aerial view of wooded acreage at 8461 FM 2578 in Terrell, Texas"
+        },
+        {
+          src: "Images/terrell-171-acres-02.jpg",
+          alt: "Aerial view of the property and road frontage at 8461 FM 2578"
+        },
+        {
+          src: "Images/terrell-171-acres-03.jpg",
+          alt: "Tree-covered grounds at the 8461 FM 2578 property"
+        },
+        {
+          src: "Images/terrell-171-acres-04.jpg",
+          alt: "Aerial view of open acreage and a pond at 8461 FM 2578"
+        },
+        {
+          src: "Images/terrell-171-acres-05.jpg",
+          alt: "Aerial view of open land at 8461 FM 2578 in Terrell"
+        }
+      ],
+      photoNote: "Property photos supplied by LAND-STAR.",
       listingLinks: [],
       brochure: {
         href: "pdfs/8461-FM-2578-Terrell-TX-75160.pdf",
@@ -516,9 +1058,10 @@
   document.getElementById("property-request").href = requestUrl(property.name, "property information");
   document.getElementById("property-map-link").href = property.map.url;
   document.getElementById("property-map-frame").src = "https://www.google.com/maps?q=" +
-    encodeURIComponent(property.map.coordinates) + "&z=15&output=embed";
+    encodeURIComponent(property.map.coordinates || property.map.query) + "&z=15&output=embed";
   document.getElementById("property-map-frame").title = "Map showing " + property.address;
-  document.getElementById("property-map-coordinates").textContent = property.map.coordinates;
+  document.getElementById("property-map-coordinates").textContent = property.map.coordinates || "";
+  document.getElementById("property-map-coordinates").hidden = !property.map.coordinates;
   document.getElementById("overview-heading").textContent = property.overview;
   document.getElementById("property-description").innerHTML = property.description.map(function (paragraph) {
     return "<p>" + escapeHtml(paragraph) + "</p>";
