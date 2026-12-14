@@ -191,6 +191,11 @@
       ],
       photoNote: "Property photos supplied by LAND-STAR.",
       listingLinks: [],
+      brochure: {
+        href: "pdfs/SUNSHINE-ROAD-HOLLAND-MARKETING-BROCHURE.pdf",
+        title: "Marketing brochure",
+        description: "Sunshine Road Holland property brochure (PDF)"
+      },
       source: "https://www.crexi.com/properties/2649913/holland-tx-76534",
       map: {
         url: "https://www.google.com/maps/search/?api=1&query=Sunshine+Road%2C+Holland%2C+TX+76534",
