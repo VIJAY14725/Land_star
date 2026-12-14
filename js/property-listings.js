@@ -108,6 +108,11 @@
       ],
       photoNote: "Property photos and parcel image supplied by LAND-STAR.",
       listingLinks: [],
+      brochure: {
+        href: "pdfs/PECAN-GAP-FM-1530.pdf",
+        title: "Marketing brochure",
+        description: "Pecan Gap FM 1530 property brochure (PDF)"
+      },
       source: "https://www.crexi.com/properties/2784503/texas-farm-to-market-road-1530",
       map: {
         url: "https://www.google.com/maps/search/?api=1&query=Farm+to+Market+Road+1530%2C+Pecan+Gap%2C+TX+75469",
@@ -326,6 +331,11 @@
       ],
       photoNote: "Property photos and parcel image supplied by LAND-STAR.",
       listingLinks: [],
+      brochure: {
+        href: "pdfs/999-HALL-ROAD-SHERMAN-154AC.pdf",
+        title: "Marketing brochure",
+        description: "999 Hall Road Sherman property brochure (PDF)"
+      },
       source: "https://www.crexi.com/properties/2599654/texas-999-hall-rd-sherman-tx-75090?recommId=7a77bc6020309e1a35c648399130bd65",
       map: {
         url: "https://www.google.com/maps/search/?api=1&query=999+Hall+Road%2C+Sherman%2C+TX+75090",
@@ -384,6 +394,11 @@
       ],
       photoNote: "Property photos supplied by LAND-STAR.",
       listingLinks: [],
+      brochure: {
+        href: "pdfs/Hwy-79-Milam-LAND-STAR-LLC.pdf",
+        title: "Marketing brochure",
+        description: "Hwy 79 300 CR 354 Gause property brochure (PDF)"
+      },
       source: "https://www.crexi.com/properties/1983172/texas-hwy-79-300-cr-354-gause-texas-77857?recommId=64aa56a1b06cf61826737605dcfbb15a",
       map: {
         url: "https://www.google.com/maps/search/?api=1&query=Hwy+79%2C+300+CR+354%2C+Gause%2C+TX+77857",
@@ -550,10 +565,6 @@
         "Verify utility capacity, floodplain, drainage, soils, environmental conditions and subdivision requirements."
       ],
       photos: [
-        {
-          src: "Images/Cedar-Creek-picture.JPG",
-          alt: "Original property image for the High Grove Road land listing in Cedar Creek, Texas"
-        },
         {
           src: "Images/cedar-creek-high-grove-01.jpg",
           alt: "Property photo 1 of TBD 732 High Grove Road in Cedar Creek, Texas"
