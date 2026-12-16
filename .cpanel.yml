@@ -1,0 +1,11 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/a95418930/public_html/land-star.us
+    - test -d "$DEPLOYPATH" || exit 1
+
+    # Deploy HTML pages
+    - /bin/cp -p *.html "$DEPLOYPATH/"
+
+    # Deploy website assets
+    - /bin/cp -Rp Images css fonts js pdfs "$DEPLOYPATH/"
