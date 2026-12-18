@@ -6,22 +6,23 @@
       address: "Farm to Market Road 1530, Pecan Gap, TX 75469",
       subtitle: "Land for sale · Pecan Gap, Texas",
       type: "Land",
-      acreage: "Contact LAND-STAR for current acreage",
+      acreage: "237.78 acres",
       frontage: "Farm to Market Road 1530",
       overview: "Farm to Market Road 1530 | Pecan Gap, Texas",
       description: [
-        "This land listing is located on Farm to Market Road 1530 in Pecan Gap, Texas. See the original Crexi listing or contact LAND-STAR for current acreage, pricing and offering materials.",
+        "This 237.78-acre land listing is located on Farm to Market Road 1530 in Pecan Gap, Texas. See the Land.com or Crexi listing, or contact LAND-STAR for current pricing and offering materials.",
         "Confirm property boundaries, access, utilities, land-use requirements and other property details with current listing materials and qualified professionals."
       ],
       highlights: [
         "Farm to Market Road 1530, Pecan Gap, TX 75469",
         "Property photos and parcel image included in the gallery",
-        "Contact LAND-STAR or view Crexi for current listing information"
+        "237.78 acres in Pecan Gap, TX 75469",
+        "View the Land.com listing or contact LAND-STAR for current information"
       ],
       facts: [
         ["Property type", "Land"],
         ["Location", "Pecan Gap, TX 75469"],
-        ["Acreage", "Contact LAND-STAR for current acreage"],
+        ["Acreage", "237.78 acres"],
         ["Road reference", "Farm to Market Road 1530"]
       ],
       dueDiligence: [
@@ -107,7 +108,11 @@
         }
       ],
       photoNote: "Property photos and parcel image supplied by LAND-STAR.",
-      listingLinks: [],
+      listingLinks: [{
+        href: "https://www.land.com/property/237.78-acres-in-delta-county-texas/26571609/",
+        title: "Land.com",
+        ariaLabel: "View Farm to Market Road 1530 in Pecan Gap on Land.com"
+      }],
       brochure: {
         href: "pdfs/PECAN-GAP-FM-1530.pdf",
         title: "Marketing brochure",
@@ -208,15 +213,15 @@
       address: "13762 CR 108, Venus, TX 76084",
       subtitle: "Land listing · Venus, Texas",
       type: "Land",
-      acreage: "Contact LAND-STAR for current acreage",
+      acreage: "99.28 acres",
       frontage: "County Road 108",
       overview: "13762 County Road 108 | Venus, Texas",
       description: [
-        "This land listing is at 13762 County Road 108 in Venus, Texas. Visit the Crexi listing or contact LAND-STAR for current acreage, pricing and offering materials.",
+        "This approximately 99.28-acre land listing is at 13762 County Road 108 in Venus, Texas. Visit the Crexi listing or contact LAND-STAR for current pricing and offering materials.",
         "Confirm property boundaries, access, utilities, land-use requirements and other property details using current listing materials and qualified professionals."
       ],
       highlights: [
-        "13762 County Road 108",
+        "Approximately 99.28 acres at 13762 County Road 108",
         "Venus, TX 76084",
         "Contact LAND-STAR or view Crexi for current listing information"
       ],
@@ -224,7 +229,7 @@
         ["Property type", "Land"],
         ["Location", "Venus, TX 76084"],
         ["Road reference", "County Road 108"],
-        ["Acreage", "Contact LAND-STAR for current acreage"]
+        ["Acreage", "99.28 acres"]
       ],
       dueDiligence: [
         "Verify acreage, boundaries, legal access and title using current survey and title materials.",
@@ -266,6 +271,11 @@
       ],
       photoNote: "Property photos supplied by LAND-STAR.",
       listingLinks: [],
+      brochure: {
+        href: "pdfs/13762-CR-108-VENUS-TX-76084.pdf",
+        title: "Marketing brochure",
+        description: "13762 County Road 108 Venus property brochure (PDF)"
+      },
       source: "https://www.crexi.com/properties/2012555/texas-13762-cr-108-venus-texas-76084?recommId=3f141199ff8ba3a14b4ad097f8aec9e1",
       map: {
         url: "https://www.google.com/maps/search/?api=1&query=13762+County+Road+108%2C+Venus%2C+TX+76084",
@@ -274,25 +284,25 @@
     },
     "sherman-hall-road": {
       name: "999 Hall Road",
-      cardTitle: "Sherman TX 75090 | 11.7 Acres",
+      cardTitle: "Sherman TX 75090 | 154.29 Acres",
       address: "999 Hall Road, Sherman, TX 75090",
-      subtitle: "11.7 acres · Sherman, Texas",
+      subtitle: "154.29 acres · Sherman, Texas",
       type: "Land",
-      acreage: "11.7 acres",
+      acreage: "154.29 acres",
       frontage: "Hall Road",
       overview: "999 Hall Road | Sherman, Texas",
       description: [
-        "This approximately 11.7 acre land listing is at 999 Hall Road in Sherman, Texas. Visit the Crexi listing or contact LAND-STAR for current property details and offering materials.",
+        "This approximately 154.29-acre land listing is at 999 Hall Road in Sherman, Texas. Visit the Land.com or Crexi listing, or contact LAND-STAR for current property details and offering materials.",
         "Confirm acreage, boundaries, access, utilities, land-use requirements and other property details using current listing materials and qualified professionals."
       ],
       highlights: [
-        "Approximately 11.7 acres",
+        "Approximately 154.29 acres",
         "999 Hall Road, Sherman, TX 75090",
         "See Crexi or contact LAND-STAR for current listing information"
       ],
       facts: [
         ["Property type", "Land"],
-        ["Acreage", "11.7 acres"],
+        ["Acreage", "154.29 acres"],
         ["Location", "Sherman, TX 75090"],
         ["Road reference", "Hall Road"]
       ],
@@ -335,7 +345,11 @@
         }
       ],
       photoNote: "Property photos and parcel image supplied by LAND-STAR.",
-      listingLinks: [],
+      listingLinks: [{
+        href: "https://www.land.com/property/154.29-acres-in-grayson-county-texas/29626542/",
+        title: "Land.com",
+        ariaLabel: "View 999 Hall Road in Sherman on Land.com"
+      }],
       brochure: {
         href: "pdfs/999-HALL-ROAD-SHERMAN-154AC.pdf",
         title: "Marketing brochure",
@@ -353,23 +367,23 @@
       address: "Hwy 79, 300 CR 354, Gause, TX 77857",
       subtitle: "Land listing · Gause, Texas",
       type: "Land",
-      acreage: "Contact LAND-STAR for current acreage",
+      acreage: "178.11 acres",
       frontage: "Highway 79 and County Road 354",
       overview: "Highway 79 and County Road 354 | Gause, Texas",
       description: [
-        "This land listing is at Highway 79 and County Road 354 in Gause, Texas. Visit the Crexi listing or contact LAND-STAR for current acreage, pricing and offering materials.",
+        "This 178.11-acre land listing is at Highway 79 and County Road 354 in Gause, Texas. Visit the Land.com or Crexi listing, or contact LAND-STAR for current pricing and offering materials.",
         "Confirm property boundaries, access, utilities, land-use requirements and other property details using current listing materials and qualified professionals."
       ],
       highlights: [
-        "Highway 79 and County Road 354",
+        "178.11 acres at Highway 79 and County Road 354",
         "Gause, TX 77857",
         "Contact LAND-STAR or view Crexi for current listing information"
       ],
       facts: [
         ["Property type", "Land"],
         ["Location", "Gause, TX 77857"],
-        ["Road reference", "Highway 79 and County Road 354"],
-        ["Acreage", "Contact LAND-STAR for current acreage"]
+        ["Acreage", "178.11 acres"],
+        ["Road reference", "Highway 79 and County Road 354"]
       ],
       dueDiligence: [
         "Verify acreage, boundaries, legal access and title using current survey and title materials.",
@@ -398,7 +412,11 @@
         }
       ],
       photoNote: "Property photos supplied by LAND-STAR.",
-      listingLinks: [],
+      listingLinks: [{
+        href: "https://www.land.com/property/178.11-acres-in-milam-county-texas/26570809/",
+        title: "Land.com",
+        ariaLabel: "View the Gause property on Land.com"
+      }],
       brochure: {
         href: "pdfs/Hwy-79-Milam-LAND-STAR-LLC.pdf",
         title: "Marketing brochure",
@@ -496,23 +514,23 @@
       address: "600 CR 242, Georgetown, TX 78633",
       subtitle: "Georgetown, Texas · Property materials available",
       type: "Land",
-      acreage: "Contact LAND-STAR for current acreage",
+      acreage: "189.79 acres",
       frontage: "County Road 242 address",
       overview: "Georgetown Land Listing | 600 CR 242",
       description: [
-        "The 600 CR 242 property is a LAND-STAR sale listing in Georgetown, Texas. A property image and a marketing PDF are available with this listing.",
+        "The 600 CR 242 property is a 189.79-acre LAND-STAR sale listing in Georgetown, Texas. Property images and a marketing PDF are available with this listing.",
         "Request the current survey and offering materials to confirm acreage, access, utility service, land-use requirements and any development or concept-plan status before evaluating a proposed use."
       ],
       highlights: [
-        "Georgetown, Texas location",
+        "189.79 acres in Georgetown, Texas",
         "County Road 242 address",
-        "Marketing PDF and property image available below",
+        "Marketing PDF and property images available below",
         "Confirm acreage, access, utilities and applicable approvals during due diligence"
       ],
       facts: [
         ["Property type", "Land"],
         ["Location", "600 CR 242, Georgetown, TX 78633"],
-        ["Acreage", "Confirm with LAND-STAR"],
+        ["Acreage", "189.79 acres"],
         ["Road reference", "County Road 242"]
       ],
       dueDiligence: [
@@ -520,12 +538,34 @@
         "Confirm access, utility availability and capacity, and applicable land-use requirements.",
         "Independently verify drainage, floodplain, easements, environmental conditions and any planning approvals."
       ],
-      photos: [{
-        src: "Images/Co Rd 242 600 Georgetown.jpg",
-        alt: "Aerial property image for 600 CR 242 in Georgetown, Texas"
+      photos: [
+        {
+          src: "Images/Co Rd 242 600 Georgetown.jpg",
+          alt: "Aerial property image for 600 CR 242 in Georgetown, Texas"
+        },
+        {
+          src: "Images/georgetown-cr-242-01.jpg",
+          alt: "Aerial view across the 600 CR 242 tract in Georgetown, Texas"
+        },
+        {
+          src: "Images/georgetown-cr-242-02.jpg",
+          alt: "Aerial view of open acreage and road access near 600 CR 242"
+        },
+        {
+          src: "Images/georgetown-cr-242-03.jpg",
+          alt: "Aerial view of open fields and tree cover at the Georgetown tract"
+        },
+        {
+          src: "Images/georgetown-cr-242-04.jpg",
+          alt: "Aerial view of the Georgetown tract and nearby farm buildings"
+        }
+      ],
+      photoNote: "Property photos supplied by LAND-STAR.",
+      listingLinks: [{
+        href: "https://www.land.com/property/189.79-acres-in-williamson-county-texas/18239077/",
+        title: "Land.com",
+        ariaLabel: "View the 600 CR 242 Georgetown property on Land.com"
       }],
-      photoNote: "LAND-STAR property image.",
-      listingLinks: [],
       brochure: {
         href: "pdfs/600-CR-242-GEORGETOWN-TX-78633.pdf",
         title: "Marketing brochure",
@@ -628,9 +668,9 @@
       name: "7405 Waters Edge Court",
       cardTitle: "Waters Edge 75056",
       address: "7405 Waters Edge Ct, The Colony, TX 75056-3494",
-      subtitle: "The Colony, Texas · Request current property information",
+      subtitle: "0.39 acres · The Colony, Texas",
       type: "Sale listing",
-      acreage: "Contact LAND-STAR for current acreage",
+      acreage: "0.39 acres",
       frontage: "Waters Edge Court address",
       overview: "The Colony Listing | 7405 Waters Edge Court",
       description: [
@@ -640,11 +680,12 @@
       highlights: [
         "The Colony, Texas location",
         "7405 Waters Edge Court address",
-        "Request current acreage, property specifications and supporting materials"
+        "0.39 acres",
+        "Request current property specifications and supporting materials"
       ],
       facts: [
         ["Location", "7405 Waters Edge Ct, The Colony, TX 75056-3494"],
-        ["Acreage", "Confirm with LAND-STAR"],
+        ["Acreage", "0.39 acres"],
         ["Property details", "Request current listing materials"]
       ],
       dueDiligence: [
@@ -730,6 +771,11 @@
       }],
       photoNote: "Image from the Crexi property listing.",
       listingLinks: [],
+      brochure: {
+        href: "pdfs/Reimers-Peacock-Road-Spicewood.pdf",
+        title: "Marketing brochure",
+        description: "Reimers-Peacock Road Spicewood property brochure (PDF)"
+      },
       source: "https://www.crexi.com/properties/2443403/texas-hwy-71-reimers-peacock-rd-spicewood-tx-78669",
       map: {
         url: "https://www.google.com/maps/place/30%C2%B021'02.5%22N+98%C2%B003'50.9%22W/@30.3506984,-98.0654734,979m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d30.350696!4d-98.064137?entry=ttu&g_ep=EgoyMDI2MTEwNC4wIKXMDSoASAFQAw%3D%3D",
@@ -781,9 +827,13 @@
         {
           src: "https://crexi.com/images/format=auto,width=900,height=600/assets/1993996/c9d0a564705e4503ad1e878d9a6a0553.JPG",
           alt: "Additional property image for the Liberty Hill Highway 183 listing"
+        },
+        {
+          src: "Images/liberty-hill-4150-01.jpg",
+          alt: "Aerial view of the 35.01-acre Liberty Hill tract near US Highway 183 and FM 3405"
         }
       ],
-      photoNote: "Images from the Crexi property listing.",
+      photoNote: "Images from the Crexi property listing and LAND-STAR.",
       listingLinks: [],
       brochure: {
         href: "pdfs/4150-N-Hwy-183-Liberty-Hill-TX-78642.pdf",
@@ -826,12 +876,34 @@
         "Confirm water and electric service, wastewater permitting, capacity and connection costs.",
         "Evaluate drainage, floodplain, environmental conditions and applicable land-use approvals."
       ],
-      photos: [{
-        src: "Images/sealy image.jpg",
-        alt: "Property image for the Sens Road land listing in Sealy, Texas"
-      }],
+      photos: [
+        {
+          src: "Images/sealy image.jpg",
+          alt: "Property image for the Sens Road land listing in Sealy, Texas"
+        },
+        {
+          src: "Images/sealy-tract-01.jpg",
+          alt: "Aerial view of open acreage at the Sens Road tract in Sealy, Texas"
+        },
+        {
+          src: "Images/sealy-tract-02.jpg",
+          alt: "Aerial view across the open Sens Road property in Sealy, Texas"
+        },
+        {
+          src: "Images/sealy-tract-03.jpg",
+          alt: "Aerial view of fields and access roads on the Sealy tract"
+        },
+        {
+          src: "Images/sealy-tract-04.jpg",
+          alt: "Ground-level view of open land and a farm building on the Sealy property"
+        }
+      ],
       photoNote: "LAND-STAR property image.",
-      listingLinks: [],
+      listingLinks: [{
+        href: "https://www.land.com/property/sens-rd-sealy-texas-77474/24331757/",
+        title: "Land.com",
+        ariaLabel: "View the Sens Road Sealy property on Land.com"
+      }],
       brochure: {
         href: "pdfs/sealy brochure.pdf",
         title: "Marketing brochure",
@@ -941,7 +1013,11 @@
         }
       ],
       photoNote: "Property photos supplied by LAND-STAR.",
-      listingLinks: [],
+      listingLinks: [{
+        href: "https://www.land.com/property/115.8-acres-in-bell-county-texas/22346120/",
+        title: "Land.com",
+        ariaLabel: "View Harold Clark Road in Bartlett on Land.com"
+      }],
       brochure: {
         href: "pdfs/bartlett brochure.pdf",
         title: "Marketing brochure",
@@ -1007,7 +1083,11 @@
         }
       ],
       photoNote: "Property photos supplied by LAND-STAR.",
-      listingLinks: [],
+      listingLinks: [{
+        href: "https://www.land.com/property/171.41-acres-in-kaufman-county-texas/23385690/",
+        title: "Land.com",
+        ariaLabel: "View 8461 FM 2578 in Terrell on Land.com"
+      }],
       brochure: {
         href: "pdfs/8461-FM-2578-Terrell-TX-75160.pdf",
         title: "Marketing brochure",
